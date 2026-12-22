@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏎️</text></svg>">
+<title>MOCHI GRAND PRIX — Turbo Kart Racing</title>
+<style>
+  html,body{margin:0;padding:0;background:#160b2e;height:100%;overflow:hidden;
+    font-family:"Segoe UI",system-ui,-apple-system,"Hiragino Sans",sans-serif;}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(1200px 700px at 50% 30%,#3b1d6e 0%,#160b2e 70%);}
+  canvas{display:block;width:min(100vw,177.78vh);height:min(56.25vw,100vh);
+    box-shadow:0 18px 70px rgba(0,0,0,.55);border-radius:6px;background:#87ceeb;}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="cv" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
